@@ -16,7 +16,7 @@ Oh heck yes—every good PC build wiki deserves a solid contents page to keep th
 3. **Parts List & Components**
    - CPU
    - GPU
-   - Motherboard
+   - [MOTHERBOARD!](MOTHERBOARD!)
    - RAM
    - Storage (SSD/HDD)
    - Power Supply (PSU)
