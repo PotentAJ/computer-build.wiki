@@ -14,7 +14,7 @@ Oh heck yes—every good PC build wiki deserves a solid contents page to keep th
    - Compatibility Checks (No, the CPU won’t fit in the RAM slot)
 
 3. **Parts List & Components**
-   - [WHAT IS A CPU???](WHATISACPU???)
+   - [WHAT IS A CPU???](CPU???)
    - GPU
    - [MOTHERBOARD!](MOTHERBOARD!)
    - RAM
